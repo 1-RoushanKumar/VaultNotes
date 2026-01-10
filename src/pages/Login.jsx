@@ -62,7 +62,7 @@ export default function Login() {
               />
             </svg>
           </div>
-          <h2 className="text-3xl font-bold text-slate-900">Private Vault</h2>
+          <h2 className="text-3xl font-bold text-slate-900">NoteLock</h2>
           <p className="mt-2 text-slate-600">
             {isSignUp ? "Create your secure account" : "Welcome back"}
           </p>

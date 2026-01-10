@@ -109,7 +109,7 @@ const Dashboard = () => {
                 </svg>
               </div>
               <h1 className="text-xl font-semibold text-slate-900">
-                Private Vault
+                NoteLock
               </h1>
             </div>
             <div className="flex items-center gap-4">
